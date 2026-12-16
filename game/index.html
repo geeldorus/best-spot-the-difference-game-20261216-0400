@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twinlight Atelier — Spot the Difference</title>
+<style>
+  html,body{margin:0;padding:0;background:#141021;height:100%;overflow:hidden}
+  #stage{display:block;margin:0 auto;background:#1d1730;width:min(100vw,calc((100vh - 46px)*16/9));height:auto}
+  #bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;justify-content:center;padding:6px;background:rgba(20,16,33,.92)}
+  #bar button{font:600 13px system-ui,sans-serif;color:#ffe9b8;background:#33265c;border:1px solid #6b55b8;border-radius:8px;padding:6px 14px;cursor:pointer}
+  #bar button:hover{background:#45337c}
+</style>
+</head>
+<body>
+<canvas id="stage" width="1280" height="720"></canvas>
+<div id="bar">
+  <button data-act="hint">Hint (H)</button>
+  <button data-act="bank">Bank echoes (B)</button>
+  <button data-act="push">Push on (P)</button>
+  <button data-act="worlds">Worlds (W)</button>
+  <button data-act="codex">Codex (C)</button>
+  <button data-act="next">Next scene (N)</button>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
